@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Dra. Kellen Silva - Landing Page Odontologia
 
-## Getting Started
+Este é o repositório da landing page profissional da Dra. Kellen Silva, desenvolvida com **Next.js**, **Tailwind CSS** e **Vanilla CSS** para máxima fidelidade ao design e performance.
 
-First, run the development server:
+## 🚀 Funcionalidades
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- **7 Seções Premium:** 
+  - Hero estilizado com glassmorphism.
+  - Grade de especialidades com ícones personalizados.
+  - Seção de experiência com carrossel infinito (marquee).
+  - Galeria da clínica com layout moderno.
+  - Perfil profissional otimizado para mobile.
+  - Depoimentos de pacientes em cards.
+  - FAQ interativo em formato de acordeão.
+- **Interatividade:** Header fixo que aparece ao rolar a página.
+- **Responsividade Total:** Design 100% adaptado para dispositivos móveis, tablets e desktops.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Tecnologias Utilizadas
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- [Next.js](https://nextjs.org/) (App Router)
+- [React](https://reactjs.org/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [CSS3](https://developer.mozilla.org/en-US/docs/Web/CSS) (Custom Properties & Animations)
+- [Google Fonts](https://fonts.google.com/specimen/Outfit) (Outfit)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🏁 Como Rodar o Projeto
 
-## Learn More
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/nanoca031212/Odonto.git
+   ```
+2. Instale as dependências:
+   ```bash
+   npm install
+   ```
+3. Inicie o servidor de desenvolvimento:
+   ```bash
+   npm run dev
+   ```
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Desenvolvido com foco em excelência e conversão para clínicas odontológicas premium.
