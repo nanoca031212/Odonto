@@ -1,0 +1,167 @@
+.profile {
+  position: relative;
+  padding: 100px 24px;
+  background: #ffffff;
+  overflow: hidden;
+  font-family: var(--font-outfit), sans-serif;
+}
+
+.profile-bg-logo {
+  position: absolute;
+  top: -100px;
+  left: -50px;
+  width: 500px;
+  height: 500px;
+  opacity: 0.03;
+  filter: blur(40px);
+  z-index: 0;
+  transform: rotate(-15deg);
+}
+
+.profile-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* Left Content */
+.profile-content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.profile-content h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin-bottom: 8px;
+}
+
+.profile-content p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #475569;
+}
+
+.profile-highlight {
+  color: #2D5A85 !important;
+  font-weight: 600;
+}
+
+/* Right Visual */
+.profile-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.profile-img {
+  max-width: 100%;
+  height: auto;
+  z-index: 1;
+}
+
+/* Circular Badge */
+.experience-badge {
+  position: absolute;
+  top: 15%;
+  left: -10%;
+  width: 140px;
+  height: 140px;
+  z-index: 2;
+  animation: rotate 20s linear infinite;
+}
+
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.experience-badge svg {
+  width: 100%;
+  height: 100%;
+}
+
+.experience-badge text {
+  fill: #64748b;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+/* Certification Labels */
+.cert-label {
+  position: absolute;
+  padding: 14px 24px;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #1e3a5f;
+  z-index: 2;
+  white-space: nowrap;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.cert-1 { bottom: 40%; right: -5%; }
+.cert-2 { bottom: 25%; right: -15%; }
+.cert-3 { bottom: 10%; right: -10%; }
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .profile-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 40px;
+  }
+  
+  .profile-content {
+    order: 1;
+    padding: 0 10px;
+  }
+  
+  .profile-visual {
+    order: 2;
+    max-width: 450px;
+    margin: 40px auto 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .experience-badge {
+    display: none;
+  }
+
+  .cert-label {
+    display: none;
+  }
+
+  .profile-img {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .profile {
+    padding: 60px 16px;
+  }
+  
+  .profile-content h2 {
+    font-size: 2rem;
+  }
+
+  .profile-bg-logo {
+    width: 300px;
+    height: 300px;
+  }
+}
